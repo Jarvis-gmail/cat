@@ -1,0 +1,1 @@
+/third_party/clash-meta/*.apk filter=lfs diff=lfs merge=lfs -text
